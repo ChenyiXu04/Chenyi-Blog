@@ -31,9 +31,9 @@
 
 == 从哪里开始
 
-- 最新更新在 #link("/Blog/")[博客]
-- 想了解我在做什么研究，可以看 #link("/CV/")[简历]
-- 开站第一篇是 #link("/Blog/2026-09-19-opening/")[开篇]
+- 最新更新在 #link("/Chenyi-Blog/Blog/")[博客]
+- 想了解我在做什么研究，可以看 #link("/Chenyi-Blog/CV/")[简历]
+- 开站第一篇是 #link("/Chenyi-Blog/Blog/2026-09-19-opening/")[开篇]
 喜欢就常来坐坐。想聊电影、聊研究，或者只是路过打个招呼，都欢迎写信#footnote[
   #link("mailto:chenyixu2004@gmail.com")[chenyixu2004\@gmail.com]
 ]给我。

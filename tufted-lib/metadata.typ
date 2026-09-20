@@ -91,8 +91,8 @@
     "Untitled Page"
   }
   html.title(page-title)
-  html.link(rel: "icon", type: "image/svg+xml", href: "/assets/favicon.svg")
-  html.link(rel: "icon", href: "/assets/favicon.ico")
+  html.link(rel: "icon", type: "image/svg+xml", href: "/Chenyi-Blog/assets/favicon.svg")
+  html.link(rel: "icon", href: "/Chenyi-Blog/assets/favicon.ico")
 
   // Date
   if type(date) == datetime {
@@ -107,7 +107,7 @@
     html.link(
       rel: "alternate",
       type: "application/rss+xml",
-      href: "/feed.xml",
+      href: "/Chenyi-Blog/feed.xml",
       title: rss-title + " RSS Feed",
     )
   }

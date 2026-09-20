@@ -9,10 +9,10 @@
   // 例如，如果你想添加一个 Entry 页，你需要添加 `"/Entry/": "Entry"`
   // 然后在 `content/` 路径中新建 `Entry/`路径，在其中添加 `index.typ` 作为 Entry 页的内容
   header-links: (
-    "/": "首页",
-    "/Blog/": "博客",
-    "/CV/": "简历",
-    "/Docs/": "文档",
+    "/Chenyi-Blog/": "首页",
+    "/Chenyi-Blog/Blog/": "博客",
+    "/Chenyi-Blog/CV/": "简历",
+    "/Chenyi-Blog/Docs/": "文档",
   ),
 
   /// 网站的站点标题。会显示在浏览器标签页以及 SEO/社交分享卡片中。

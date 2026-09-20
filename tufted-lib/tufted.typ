@@ -36,7 +36,8 @@
   footer-elements: (),
 
   // Custom CSS and JS Scripts
-  css: ("/assets/custom.css",),
+  // Project Pages live under /Chenyi-Blog/; keep asset URLs rooted there.
+  css: ("/Chenyi-Blog/assets/custom.css",),
   js-scripts: (),
 
   content,
@@ -72,8 +73,8 @@
         // load CSS
         let base-css = (
           "https://cdnjs.cloudflare.com/ajax/libs/tufte-css/1.8.0/tufte.min.css",
-          "/assets/tufted.css",
-          "/assets/theme.css",
+          "/Chenyi-Blog/assets/tufted.css",
+          "/Chenyi-Blog/assets/theme.css",
         )
         for (css-link) in (base-css + css).dedup() {
           html.link(rel: "stylesheet", href: css-link)
@@ -81,13 +82,13 @@
 
         // load JS scripts
         let base-js = (
-          "/assets/code-blocks.js",
-          "/assets/format-headings.js",
-          "/assets/theme-toggle.js",
-          "/assets/marginnote-toggle.js",
-          "/assets/toc.js",
-          "/assets/back-to-top.js",
-          "/assets/math-copy.js",
+          "/Chenyi-Blog/assets/code-blocks.js",
+          "/Chenyi-Blog/assets/format-headings.js",
+          "/Chenyi-Blog/assets/theme-toggle.js",
+          "/Chenyi-Blog/assets/marginnote-toggle.js",
+          "/Chenyi-Blog/assets/toc.js",
+          "/Chenyi-Blog/assets/back-to-top.js",
+          "/Chenyi-Blog/assets/math-copy.js",
         )
         for (js-src) in (base-js + js-scripts).dedup() {
           html.script(src: js-src)
