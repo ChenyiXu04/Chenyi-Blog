@@ -1,18 +1,14 @@
 #import "../index.typ": template, tufted
 #show: template.with(
   title: "Docs",
-  description: "Docs for Tufted Blog Template",
+  description: "论文、代码、视频与图片。",
 )
 
-= 文档 / Docs
+= Docs
 
-- 中文文档
-  - #link("website-config/", "网站配置")
-  - #link("typst-example/", "Typst 功能速览与样例")
-  - #link("github-deploy/", "GitHub 网站部署")
-  - #link("custom-styling/", "自定义样式")
-- English Documents
-  - #link("website-config-en/", "Website Configuration")
-  - #link("typst-example-en/", "Typst Example")
-  - #link("github-deploy-en/", "GitHub Deployment")
-  - #link("custom-styling-en/", "Custom Styling")
+按类型收在一起。想看哪一类，点进去就行。
+
+- #link("papers/")[*论文*] — 发表与预印本
+- #link("code/")[*代码*] — 仓库与小工具
+- #link("videos/")[*视频*] — 演示、讲解和录屏
+- #link("images/")[*图片*] — 示意图、截图和照片

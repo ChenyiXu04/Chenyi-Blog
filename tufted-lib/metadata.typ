@@ -91,6 +91,7 @@
     "Untitled Page"
   }
   html.title(page-title)
+  html.link(rel: "icon", type: "image/svg+xml", href: "/assets/favicon.svg")
   html.link(rel: "icon", href: "/assets/favicon.ico")
 
   // Date

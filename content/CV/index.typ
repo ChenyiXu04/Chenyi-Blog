@@ -1,69 +1,47 @@
 #import "../index.typ": template, tufted
 #show: template.with(
-  title: "Edward R. Tufte",
-  description: "CV of Edward R. Tufte",
-  lang: "en"
+  title: "Chenyi Xu — CV",
+  description: "Curriculum Vitae of Chenyi Xu",
+  lang: "en",
 )
-#import "@preview/citegeist:0.2.2": load-bibliography
 
-= Edward R. Tufte
-
-#tufted.margin-note[
-  Statistician, Artist, and Professor Emeritus \
-  Website: #link("https://www.edwardtufte.com")[edwardtufte.com] \
-  Email: #link("mailto:noreply@edwardtufte.com", "noreply@edwardtufte.com")
-]
-
-#link("CV-PDF.pdf")[[PDF version is available! Click me!]]\
-#link("CV-PDF.pdf")[[点击这里查看 PDF 版本！]]
-
-Research in statistical evidence and analytical design for information visualization, integrating principles from statistics, graphic design, and cognitive science for the effective presentation of quantitative data.
-
-== Experience
-
-- *1983--Present*: Founder & Publisher, Graphics Press. Independent publishing house specializing in information design and data visualization.
-- *1977--1999*: Professor Emeritus, Yale University. Departments of Political Science, Statistics, and Computer Science.
-- *1967--1977*: Instructor, Princeton University. Woodrow Wilson School of Public and International Affairs.
-
-== Artworks
+= Chenyi Xu
 
 #tufted.margin-note[
-  #image("escaping-flatland.webp")
+  Fourth-year undergraduate \
+  Hangzhou Dianzi University \
+  Website: #link("https://chenyixu04.github.io/")[chenyixu04.github.io] \
+  GitHub: #link("https://github.com/ChenyiXu04")[ChenyiXu04] \
+  Email: #link("mailto:chenyixu2004@gmail.com", "chenyixu2004@gmail.com")
 ]
 
-#tufted.margin-note[
-  A homage to Edward R. Tufte's large stainless steel sculpture titled _Escaping Flatland_
-]
 
-Founder of Hogpen Hill Farms, a 234-acre sculpture park in Woodbury, Connecticut. Creator of large-scale works including _Larkin’s Twig_ and the _Escaping Flatland_ series, exhibited at the Aldrich Contemporary Art Museum.
-
-== Research Contributions
-
-Development of sparklines, a method for embedding high-resolution data graphics within text, and formulation of the data-ink ratio as a quantitative measure of graphical efficiency.
-
-== Books
-
-#{
-  let bib = load-bibliography(read("books.bib"))
-  for item in bib.values().rev() [
-    #let data = item.fields
-    - #strong(data.year): #emph(data.title)
-  ]
-}
-
-== Papers
-
-#{
-  let bib = load-bibliography(read("papers.bib"))
-  for item in bib.values().rev() [
-    #let data = item.fields
-    - #data.author, "#data.title," #emph(data.journal), #data.year. DOI: #link(data.url)[#data.doi]
-  ]
-}
-
+Research interests: *Computer Graphics* and *Embodied Intelligence* — 3D content creation, vision-language navigation, and bridging perception and action with foundation models. Actively seeking master's or PhD opportunities for *Fall 2027*.
 
 == Education
 
-- PhD in Political Science: Yale University (1968).
-- MS in Statistics: Stanford University.
-- BS in Statistics: Stanford University.
+- *2023.09 -- 2027.06*: B.Sc. in Computer Science and Technology, Hangzhou Dianzi University. GPA: 3.65 / 4.0.
+
+== Research Experience
+
+- *2026.07 -- Present*: Research Intern, HAI Lab, Eastern Institute of Technology (Advisor: #link("https://wentao.live/about.html")[Prof. Wentao Zhu]). JEPA-based Vision-Language-Action learning for embodied intelligence.
+- *2025.07 -- 2025.09*: Visiting Student, AGI Lab, Westlake University (Advisor: #link("https://icoz69.github.io/")[Prof. Chi Zhang]). Monocular dynamic video 4D reconstruction with 4DGS.
+- *2025.05 -- 2026.06*: Research Assistant, School of Computer Science, Hangzhou Dianzi University (Advisor: #link("https://ylqi.github.io/")[Prof. Liqi Yan]). Vision-Language-Action models and Vision-and-Language Navigation.
+
+== Selected Publications
+
+- *AR-Nav Benchmark*: Augmented Reality Navigation with Vision and Language. AAAI 2026 (*Oral*, CCF-A).
+- *Fast3Dcache*: Training-free 3D Geometry Synthesis Acceleration. CVPR 2026 (CCF-A).
+- *LongDPM*: Overlap-Aware 4D Reconstruction from Long Monocular Videos. PRCV 2026 (CCF-C).
+- *ShapeNav*: 3D Geometric Perception and Reasoning for Multi-Floor VLN. ACM MM 2026 (*Oral*, CCF-A).
+- *BrainNav*: Dual-Brain Minimal Sufficient Representation for VLN. Submitted to ICRA 2027 (CCF-B).
+
+For the full list, please refer to my #link("https://scholar.google.com/citations?user=LW7qO4UAAAAJ&hl=en")[Google Scholar]. #image("assets/scholar.svg", height: 0.1em)
+
+== Awards
+
+- CUMCM “Higher Education Press Cup”: Provincial First Prize, National Third Prize (2024).
+- University First-Class Scholarship & Outstanding Student Leader Award, HDU (2024 & 2025).
+- Zhejiang Provincial Xinmiao Talent Program: Project Leader (2025--2026).
+
+Full list and details are in the #link("assets/xcy_cv.pdf")[PDF CV].
