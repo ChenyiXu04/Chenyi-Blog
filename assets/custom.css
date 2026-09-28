@@ -3,3 +3,32 @@ CUSTOM STYLES
 
 Add your custom CSS styles here to override or extend the default styles.
 *******************************************************************************/
+
+/* Inline icons sit on the text baseline at the same height as the surrounding type. */
+/* Photo sidenotes use a caption. The matching number stays in the sentence. */
+.marginnote:has(img) > sup:first-child {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+.marginnote .margin-caption {
+	display: block;
+	margin-top: 0.4rem;
+	font-style: italic;
+	line-height: 1.35;
+}
+
+img.inline-icon {
+	height: 1em;
+	width: auto;
+	max-height: none;
+	vertical-align: -0.15em;
+	display: inline;
+}

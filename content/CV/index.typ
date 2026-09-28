@@ -36,7 +36,7 @@ Research interests: *Computer Graphics* and *Embodied Intelligence* — 3D conte
 - *ShapeNav*: 3D Geometric Perception and Reasoning for Multi-Floor VLN. ACM MM 2026 (*Oral*, CCF-A).
 - *BrainNav*: Dual-Brain Minimal Sufficient Representation for VLN. Submitted to ICRA 2027 (CCF-B).
 
-For the full list, please refer to my #link("https://scholar.google.com/citations?user=LW7qO4UAAAAJ&hl=en")[Google Scholar]. #image("assets/scholar.svg", height: 0.1em)
+For the full list, please refer to my #link("https://scholar.google.com/citations?user=LW7qO4UAAAAJ&hl=en")[Google Scholar]. #html.img(src: "assets/scholar.svg", alt: "Google Scholar", class: "inline-icon")
 
 == Awards
 
