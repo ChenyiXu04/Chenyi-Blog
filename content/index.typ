@@ -1,7 +1,8 @@
 #import "../config.typ": template, tufted
 #show: template.with(
   title: "Home",
-  description: "Chenyi 的日常角落：思考、电影、有趣的事，偶尔也聊技术。",
+  description: "Chenyi's Corner ",
+  lang: "en",
 )
 
 #tufted.margin-note({
@@ -10,31 +11,31 @@
 })
 
 #tufted.margin-note[
-  侧边这两只凤头潜鸭跟站点一起来的。我不保证以后会换成自己拍的照片，但至少现在——有鸭看，总比干巴巴的空白好。
+  These two tufted ducks came with the site. I may replace them with my own photos later. For now, ducks are better than a blank margin.
 ]
 
-= 嗨，我是 Chenyi
+= Hi, I'm Chenyi (许辰溢)
 
-欢迎来到我的小角落。
+Welcome to my little corner.
 
-这里*不只是*技术博客。更像是一个慢慢更新的朋友圈：我会写一些正在想的事、刚看完的电影、路上碰到的有趣瞬间，当然也会时不时丢几篇科研笔记、实验碎碎念，或者某个突然想通的小结论。
+This is *not only* a technical blog. It is more like a feed that updates slowly: things I am thinking about, films I just watched, small moments from the road, and, now and then, research notes, experiment scraps, or a conclusion that suddenly clicked.
 
 
-== 你会在这里看到什么
+== What you will find here
 
-- *思考*：读到一半卡住的问题、对某个观点的反驳、突然冒出来的类比
-- *电影 / 故事*：观后感、对白印象、为什么某场戏一直记得
-- *有趣的事儿*：徒步、旅行、麻将、播客、日常里值得截图的瞬间
-- *偶尔的技术*：Computer Graphics、Embodied Intelligence，以及踩坑记录
+- *Thoughts*: a question I got stuck on halfway through a paper, a pushback against some claim, an analogy that showed up uninvited
+- *Films / stories*: impressions after watching, a line that stayed, why one scene is still there
+- *Things worth keeping*: hiking, travel, mahjong, podcasts, everyday moments worth a screenshot
+- *The occasional technical note*: Computer Graphics, Embodied Intelligence, and the pitfalls along the way
 
-如果你只想来随便翻翻，也完全 ok。没有固定栏目，没有必须打卡的主题——想到什么写什么。
+If you only want to browse, that is fine. There is no fixed section, and nothing you have to check in for. I write what comes to mind.
 
-== 从哪里开始
+== Where to start
 
-- 最新更新在 #link("/Chenyi-Blog/Blog/")[博客]
-- 想了解我在做什么研究，可以看 #link("/Chenyi-Blog/CV/")[简历]
-- 开站第一篇是 #link("/Chenyi-Blog/Blog/2026-09-19-opening/")[开篇]
-喜欢就常来坐坐。想聊电影、聊研究，或者只是路过打个招呼，都欢迎写信#footnote[
+- The latest posts are on the #link("/Chenyi-Blog/Blog/")[Blog]
+- For the research, see the #link("/Chenyi-Blog/CV/")[CV]
+- The first post is #link("/Chenyi-Blog/Blog/2026-09-19-opening/")[Opening]
+
+Come by when you like. If you want to talk about films, research, or just say hello, write to me#footnote[
   #link("mailto:chenyixu2004@gmail.com")[chenyixu2004\@gmail.com]
-]给我。
-
+].
