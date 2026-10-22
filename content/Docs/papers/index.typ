@@ -1,7 +1,7 @@
 #import "../index.typ": template, tufted
 #show: template.with(
   title: "论文",
-  description: "Chenyi Xu 的论文与预印本。",
+  description: "Chenyi Xu 的论文、预印本，以及本科毕业论文材料。",
 )
 
 = 论文
@@ -13,4 +13,8 @@
 - #link("https://arxiv.org/abs/2607.23181")[*BrainNav*]: Dual-Brain Minimal Sufficient Representation for VLN. Submitted to ICRA 2027.
 
 完整列表见 #link("https://scholar.google.com/citations?user=LW7qO4UAAAAJ&hl=en")[Google Scholar]。
+
+== 毕业论文
+
+杭州电子科技大学本科毕业设计材料在 #link("hdu/")[这里]。论文正文、开题报告、任务书、LongDPM 源文件和学院模板都可以直接下载。
 
