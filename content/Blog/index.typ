@@ -8,11 +8,8 @@
 
 == 2026
 
-#tufted.blog-entry(
-  date: datetime(year: 2026, month: 12, day: 09),
-  path: "2026-12-09-tibet-plan/",
-  title: "西藏计划",
-)
+#link("/Chenyi-Blog/itinerary/重庆林芝拉萨日喀则行程.html")[西藏计划]
+
 #tufted.blog-entry(
   date: datetime(year: 2026, month: 09, day: 28),
   path: "2026-09-28-daily-notes/",
