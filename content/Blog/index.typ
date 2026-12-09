@@ -8,7 +8,7 @@
 
 == 2026
 
-#link("/Chenyi-Blog/itinerary/重庆林芝拉萨日喀则行程.html")[西藏计划]
+#link("/Chenyi-Blog/itinerary/tibet-itinerary.html")[西藏计划]
 
 #tufted.blog-entry(
   date: datetime(year: 2026, month: 09, day: 28),
